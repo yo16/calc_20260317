@@ -1,0 +1,101 @@
+/* 認証フォーム共通コンテナ: 画面中央に配置 */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+/* カード: フォームを囲む白背景のカード */
+.card {
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 32px;
+}
+
+/* タイトル: カード上部の見出し */
+.title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #212529;
+  margin-bottom: 24px;
+}
+
+/* フォーム: 縦並びレイアウト */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* フィールド: ラベルと入力のペア */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ラベル: 入力フィールドの説明 */
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #495057;
+}
+
+/* 入力フィールド: テキスト入力の共通スタイル */
+.input {
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  outline: none;
+}
+
+/* 入力フィールドのフォーカス時スタイル */
+.input:focus {
+  border-color: #228be6;
+  box-shadow: 0 0 0 2px rgba(34, 139, 230, 0.2);
+}
+
+/* エラーメッセージ: 赤文字で中央表示 */
+.error {
+  color: #e03131;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* 送信ボタン: プライマリカラーの角丸ボタン */
+.button {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #228be6;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ボタンホバー時: 少し暗く */
+.button:hover {
+  background-color: #1971c2;
+}
+
+/* ボタン無効時: グレーアウト */
+.button:disabled {
+  background-color: #adb5bd;
+  cursor: not-allowed;
+}
+
+/* リンク: フォーム下部の遷移リンク */
+.link {
+  text-align: center;
+  font-size: 14px;
+  color: #495057;
+  margin-top: 16px;
+}
