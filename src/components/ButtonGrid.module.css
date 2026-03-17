@@ -1,0 +1,66 @@
+/* ボタングリッド: 4列のグリッドレイアウト */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+/* 全ボタン共通スタイル */
+.grid button {
+  padding: 16px;
+  font-size: 18px;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+/* ボタン押下時のフィードバック */
+.grid button:active {
+  opacity: 0.7;
+}
+
+/* 数字ボタン: 白背景 */
+.number {
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.number:hover {
+  background-color: #e9ecef;
+}
+
+/* 演算子ボタン: オレンジ背景 */
+.operator {
+  background-color: #fd7e14;
+  color: #ffffff;
+}
+
+.operator:hover {
+  background-color: #e8590c;
+}
+
+/* 機能ボタン（CA, C, ←）: グレー背景 */
+.function {
+  background-color: #adb5bd;
+  color: #212529;
+}
+
+.function:hover {
+  background-color: #868e96;
+}
+
+/* イコールボタン: 青背景 */
+.equals {
+  background-color: #228be6;
+  color: #ffffff;
+}
+
+.equals:hover {
+  background-color: #1971c2;
+}
+
+/* 0ボタン: 2列分の幅 */
+.zero {
+  grid-column: span 2;
+}

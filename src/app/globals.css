@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  max-width: 100vw;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f3f5;
+  color: #212529;
+}
+
+a {
+  color: #228be6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
