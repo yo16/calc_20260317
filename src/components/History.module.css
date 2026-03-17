@@ -1,0 +1,38 @@
+.history {
+  margin-top: 16px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #495057;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.empty {
+  color: #adb5bd;
+  font-size: 14px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  padding: 6px 0;
+  font-size: 14px;
+  color: #495057;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
